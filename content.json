@@ -238,7 +238,7 @@
     "R"
    ],
    "does": "Je planningstool voor alle marketingprojecten.",
-   "note": "De agents lezen een Excel-export die elke dinsdag om 09:30 wordt gemaakt. Projecten en budgetten staan hier niet, want dit kantoor heeft geen inlog.",
+   "note": "De agents lezen een Excel-export die elke dinsdag om 09:30 wordt gemaakt. Projecten en budgetten staan alleen in de planner zelf.",
    "parts": [
     [
      "Wat je er vindt",
@@ -275,7 +275,7 @@
     "S"
    ],
    "does": "De resultaten van de LinkedIn-campagnes in Nederland en België.",
-   "note": "De Advertentie-expert leest de exportbestanden in de map op je pc. De cijfers zelf staan hier niet, want dit kantoor heeft geen inlog.",
+   "note": "De Advertentie-expert leest de exportbestanden in de map op je pc. De cijfers zelf staan alleen in LinkedIn Insights.",
    "parts": [
     [
      "Wat je er vindt",
