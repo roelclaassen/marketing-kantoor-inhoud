@@ -1,0 +1,821 @@
+{
+ "updated": "2026-12-26",
+ "status": {
+  "S": "ready",
+  "O": "ready",
+  "C": "ready",
+  "V": "ready",
+  "A": "ready",
+  "K": "ready",
+  "R": "soon"
+ },
+ "sources": {
+  "li": {
+   "name": "LinkedIn Campaign Manager",
+   "use": "De exportrobot haalt hier elke dag om 09:00 de advertentiecijfers op.",
+   "state": "auto",
+   "by": []
+  },
+  "map": {
+   "name": "Map op je pc",
+   "use": "De robot bewaart hier elke export. De advertentie-expert leest mee als je iets vraagt.",
+   "state": "auto",
+   "by": [
+    "A"
+   ]
+  },
+  "site": {
+   "name": "Insights-site",
+   "use": "Toont de cijfers uit de map als grafieken.",
+   "state": "auto",
+   "by": []
+  },
+  "web": {
+   "name": "boschrexroth.com",
+   "use": "Pagina’s bekijken. Aanpassen kunnen de agents niet.",
+   "state": "ask",
+   "by": [
+    "S",
+    "O",
+    "V",
+    "K"
+   ]
+  },
+  "hyd": {
+   "name": "Sites van concurrenten",
+   "use": "Openbare pagina’s bekijken en vergelijken.",
+   "state": "ask",
+   "by": [
+    "O"
+   ]
+  },
+  "ec": {
+   "name": "Europese Commissie",
+   "use": "Regels en termijnen controleren voor een tekst.",
+   "state": "ask",
+   "by": [
+    "C"
+   ]
+  },
+  "fair": {
+   "name": "Beurs-websites",
+   "use": "Beurzen, data en deelnemers opzoeken.",
+   "state": "ask",
+   "by": [
+    "R"
+   ]
+  },
+  "ga": {
+   "name": "Google Analytics",
+   "use": "Nodig om te zien hoeveel bezoekers de website krijgt.",
+   "state": "off",
+   "by": [
+    "A"
+   ]
+  },
+  "gsc": {
+   "name": "Google Search Console",
+   "use": "Nodig om te zien op welke zoekwoorden mensen de site vinden.",
+   "state": "off",
+   "by": [
+    "V"
+   ]
+  }
+ },
+ "topics": {
+  "merk": {
+   "name": "Brand Brain",
+   "plate": "Merk",
+   "state": "now",
+   "by": [
+    "S",
+    "O",
+    "C",
+    "V",
+    "A",
+    "K",
+    "R"
+   ],
+   "does": "De huisstijl en schrijfstijl van Rexroth. Elke agent gebruikt deze regels bij ontwerp en tekst.",
+   "note": "De agents werken met de samengevatte regels. De bestanden zelf, zoals logo’s, sjablonen en eBooks, staan in je Claude-project Brand Brain.",
+   "parts": [
+    [
+     "Kleur",
+     [
+      "Donkerblauw #002B49 en turquoise #00C8F7 zijn de hoofdkleuren",
+      "Lichtturquoise #91F0FF en de blauwgrijzen #506E81 en #A3BAC8 ondersteunen",
+      "Rood #ED0007 alleen als klein accent"
+     ]
+    ],
+    [
+     "Letter",
+     [
+      "Bosch Sans Black voor koppen, Regular voor gewone tekst",
+      "Koppen met alleen een hoofdletter aan het begin"
+     ]
+    ],
+    [
+     "Vorm",
+     [
+      "Kopregels op gekleurde balken",
+      "Foto’s altijd recht, documenten altijd A4 staand",
+      "Video’s eindigen met het vaste slotbeeld"
+     ]
+    ],
+    [
+     "Schrijfstijl",
+     [
+      "Als een senior specialist tegen een vakgenoot: precies en eerst het probleem",
+      "Claims meetbaar en met bron, zonder superlatieven",
+      "Eindigen met een praktische volgende stap"
+     ]
+    ],
+    [
+     "Bestanden in het project",
+     [
+      "Merkgids en schrijfgids",
+      "Lettertype Bosch Sans in 7 varianten",
+      "Logo’s voor licht, donker en drukwerk",
+      "10 patronen met strepen en cirkels",
+      "44 Photoshop-sjablonen voor LinkedIn, Facebook, Instagram en X",
+      "10 slotbeelden en 4 naamtitels voor video",
+      "Iconen en een overzicht van 33 webmodules"
+     ]
+    ],
+    [
+     "eBooks, serie van 15 (wacht op controle)",
+     [
+      "AI aan de Edge",
+      "De grens tussen IT en OT doorbreken",
+      "Berekeningsgids kogelomloopspindels",
+      "Hydraulische systeemreinheid",
+      "Van traditionele PLC naar app-based besturen",
+      "Cobots in de praktijk",
+      "De ergonomische fabriek",
+      "Interne logistiek 2.0",
+      "OEE-optimalisatie",
+      "Van reactief naar predictief onderhoud",
+      "Duurzaam inkopen en de CSRD",
+      "Leveranciersreductie in de machinebouw",
+      "ROI van een retrofitproject",
+      "Supply chain-risico’s beheersen",
+      "TCO-gids aandrijftechniek"
+     ]
+    ],
+    [
+     "Losse eBooks",
+     [
+      "De toekomst van fabrieken (enkele cijfers missen nog een bron)",
+      "Material flow simulation",
+      "Roadmap zero-emission productielijn (enkele cijfers missen nog een bron)"
+     ]
+    ],
+    [
+     "Whitepapers",
+     [
+      "Hydraulics 4.0 en CytroBox",
+      "Connected hydrauliek",
+      "Single-wafer cleaning"
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Social design ‘Op schaal’ (voorstel)",
+     "https://claude.ai/artifact/UUZeS4ptWQZGjDMA3ppvsx",
+     "Opent alleen in het Claude-account van Roel"
+    ]
+   ]
+  },
+  "animatie": {
+   "name": "Animation Library",
+   "plate": "Animaties",
+   "state": "now",
+   "by": [
+    "C"
+   ],
+   "does": "Je verzameling animaties en uitlegvideo’s in Rexroth-stijl, voor video’s en social berichten van de Contentmaker.",
+   "note": "De agents werken met een kopie. Nieuwe animaties komen er pas bij als Roel ze doorgeeft.",
+   "parts": [
+    [
+     "Productuitleg",
+     [
+      "A4VG: het binnenwerk van de pomp dat van richting wisselt",
+      "A6VM: het binnenwerk van de motor en de zwenkbeweging"
+     ]
+    ],
+    [
+     "Training",
+     [
+      "M7: meerdere functies tegelijk bedienen, in vier stappen en met stem",
+      "Car motion control: een auto op koers houden bij zijwind",
+      "Mass, spring, damper: massa, veer en demper met vier regelaars"
+     ]
+    ],
+    [
+     "Kennis en beurs",
+     [
+      "Tacoma Narrows: waarom de brug instortte, met stem",
+      "EHC-tractorsimulator: een spel over de hefregeling van een tractor met ploeg"
+     ]
+    ],
+    [
+     "Let op voor publicatie",
+     [
+      "De meeste video’s zijn nog een proefversie: laat de techniek eerst nakijken",
+      "Tacoma Narrows vraagt een betaald ElevenLabs-abonnement voor de stem"
+     ]
+    ]
+   ]
+  },
+  "planning": {
+   "name": "Marketing Planner",
+   "plate": "Planning",
+   "state": "now",
+   "by": [
+    "S",
+    "C",
+    "R"
+   ],
+   "does": "Je planningstool voor alle marketingprojecten.",
+   "note": "De agents lezen een Excel-export die elke dinsdag om 09:30 wordt gemaakt. Projecten en budgetten staan hier niet, want dit kantoor heeft geen inlog.",
+   "parts": [
+    [
+     "Wat je er vindt",
+     [
+      "Projecten in vier fasen: Opstart, Planning, Creatie en Uitvoering",
+      "Tijdlijn met alle projecten naast elkaar",
+      "Budget per jaar met kostenposten",
+      "AI-tips voor campagnes",
+      "Teamoverzicht en sjablonen",
+      "Archief met resultaten en geleerde lessen",
+      "Export naar Excel, PDF en CSV"
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Open de Marketing Planner",
+     "https://bosch-rexroth-marketing-planner-1.ai.studio/",
+     "Alleen met een account op de toegangslijst"
+    ],
+    [
+     "Ontwikkelrapport van de planner",
+     "https://claude.ai/artifact/1Z5HoT9wHKk3UQdcdby75o",
+     "Opent alleen in het Claude-account van Roel"
+    ]
+   ]
+  },
+  "linkedin": {
+   "name": "LinkedIn Insights",
+   "plate": "LinkedIn",
+   "state": "now",
+   "by": [
+    "A",
+    "S"
+   ],
+   "does": "De resultaten van de LinkedIn-campagnes in Nederland en België.",
+   "note": "De Advertentie-expert leest de exportbestanden in de map op je pc. De cijfers zelf staan hier niet, want dit kantoor heeft geen inlog.",
+   "parts": [
+    [
+     "Wat je er vindt",
+     [
+      "Overzicht: de stand per periode, land en businessunit",
+      "Statistieken: het verloop per week",
+      "Advertenties: wat elke advertentie kost en oplevert, met verbetertips",
+      "Demografie: wie de advertenties ziet",
+      "Beheer: ingelezen bestanden en doelen",
+      "Rapport als pdf, in het Nederlands of Engels"
+     ]
+    ],
+    [
+     "Bijgewerkt",
+     [
+      "Advertentiecijfers elke dag vanaf 09:00",
+      "Demografie elke dinsdag"
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Open LinkedIn Insights",
+     "https://rexroth-linkedin-insights.ai.studio/#/overview",
+     "Alleen met een account op de toegangslijst"
+    ]
+   ]
+  },
+  "product": {
+   "name": "Productbasis",
+   "plate": "Producten",
+   "state": "now",
+   "by": [
+    "S",
+    "O",
+    "C",
+    "V",
+    "A",
+    "K",
+    "R"
+   ],
+   "does": "Wat Rexroth aanbiedt en voor wie. De Strateeg houdt dit bij en alle agents beginnen hier.",
+   "parts": [
+    [
+     "Industrie",
+     [
+      "Industriële hydrauliek",
+      "Elektrische aandrijvingen en besturingen (ctrlX AUTOMATION)",
+      "Lineaire bewegingstechnologie, assemblagetechniek en bevestigingstechniek",
+      "Hägglunds, mobiele robotica, weerstandlassen en cobots van Kassow Robots",
+      "Motion- en transportbandsystemen"
+     ]
+    ],
+    [
+     "Mobiele machines",
+     [
+      "Mobiele hydrauliek, elektronica en telematica",
+      "Elektrische aandrijvingen (eLION) en tandwielkasten"
+     ]
+    ],
+    [
+     "Ondersteuning",
+     [
+      "Service, downloadcenter en configuratoren",
+      "Training via de Bosch Rexroth Academy"
+     ]
+    ],
+    [
+     "Doelgroep in Nederland en België",
+     [
+      "Engineers: architectuur, interfaces en specificaties",
+      "Directie: risico, winst en onderbouwing",
+      "Productie en onderhoud: omsteltijd, stilstand en praktijkvoorbeelden",
+      "Inkoop: totale kosten, energie en standaardisatie"
+     ]
+    ]
+   ],
+   "links": [
+    [
+     "Nederlandse site van Bosch Rexroth",
+     "https://www.boschrexroth.com/nl/nl/",
+     "Openbaar"
+    ]
+   ]
+  },
+  "gids": {
+   "name": "Handleidingen",
+   "plate": "Handleidingen",
+   "state": "now",
+   "by": [
+    "S",
+    "O",
+    "C",
+    "V",
+    "A",
+    "K",
+    "R"
+   ],
+   "does": "De 53 marketinghandleidingen waar de agents hun vakkennis uit halen, per agent.",
+   "links": [
+    [
+     "Alle handleidingen op GitHub",
+     "https://github.com/coreyhaines31/marketingskills",
+     "Openbaar, in het Engels"
+    ]
+   ]
+  },
+  "web": {
+   "name": "Websites en bezoekcijfers",
+   "plate": "Websites",
+   "state": "now",
+   "by": [
+    "S",
+    "O",
+    "C",
+    "V",
+    "K",
+    "R",
+    "A"
+   ],
+   "does": "Openbare websites die de agents bekijken als je iets vraagt.",
+   "parts": [
+    [
+     "Nu te gebruiken",
+     [
+      "boschrexroth.com: eigen pagina’s bekijken",
+      "Sites van concurrenten: aanbod en boodschap vergelijken",
+      "Europese Commissie: regels en termijnen controleren",
+      "Beurs-websites: data en deelnemers opzoeken"
+     ]
+    ],
+    [
+     "Nog te koppelen",
+     [
+      "Google Analytics: hoeveel bezoekers de website krijgt",
+      "Google Search Console: op welke zoekwoorden mensen de site vinden"
+     ]
+    ]
+   ]
+  },
+  "werk": {
+   "name": "Werk van het team",
+   "plate": "Resultaten",
+   "state": "now",
+   "by": [
+    "S",
+    "O",
+    "C",
+    "V",
+    "A",
+    "K",
+    "R"
+   ],
+   "does": "Wat de agents tot nu toe hebben opgeleverd. Elke dinsdag rond 10:00 komt er een weekrapport bij in Claude.",
+   "links": [
+    [
+     "Eerste resultaten van je marketingteam",
+     "https://claude.ai/artifact/8fc6Vb7THFiFpnpiUENtyf",
+     "Opent alleen in het Claude-account van Roel"
+    ],
+    [
+     "Voorstel: jouw marketingteam van 7 agents",
+     "https://claude.ai/artifact/A4DqdySmbVEkPm2ZuPSrFy",
+     "Opent alleen in het Claude-account van Roel"
+    ]
+   ]
+  }
+ },
+ "guides": {
+  "S": [
+   [
+    "product-marketing",
+    "Productbasis vastleggen of bijwerken: product, doelgroep, positionering, merkstem"
+   ],
+   [
+    "marketing-plan",
+    "Volledig marketingplan, prioriteiten, budget en volgorde"
+   ],
+   [
+    "marketing-council",
+    "Meerdere visies op één lastige keuze; noem het altijd een simulatie"
+   ],
+   [
+    "marketing-ideas",
+    "Ideeën om uit te proberen"
+   ],
+   [
+    "marketing-psychology",
+    "Waarom kopers iets wel of niet doen"
+   ],
+   [
+    "pricing",
+    "Prijzen en pakketten"
+   ],
+   [
+    "offers",
+    "Het aanbod zelf sterker maken, vooral bij trainingen, diensten en dure zakelijke producten"
+   ],
+   [
+    "launch",
+    "Introductie van een product, dienst of functie"
+   ]
+  ],
+  "O": [
+   [
+    "customer-research",
+    "Interviews, enquêtes, reviews en persona’s"
+   ],
+   [
+    "competitor-profiling",
+    "Profiel van een concurrent: aanbod, prijs, boodschap"
+   ],
+   [
+    "reverse-engineer-marketing",
+    "Uitzoeken hoe een ander bedrijf groeide en wat bruikbaar is"
+   ],
+   [
+    "competitors",
+    "Openbare vergelijkingspagina maken of controleren"
+   ]
+  ],
+  "C": [
+   [
+    "content-strategy",
+    "Onderwerpen kiezen en een contentkalender maken"
+   ],
+   [
+    "copywriting",
+    "Nieuwe tekst voor een webpagina"
+   ],
+   [
+    "copy-editing",
+    "Bestaande tekst verbeteren zonder die te herschrijven"
+   ],
+   [
+    "social",
+    "Berichten, carrousels en korte videoscripts voor sociale media"
+   ],
+   [
+    "image",
+    "Beeld maken of bewerken"
+   ],
+   [
+    "video",
+    "Video maken"
+   ],
+   [
+    "lead-magnets",
+    "Gratis weggever, zoals een checklist of gids"
+   ],
+   [
+    "free-tools",
+    "Gratis hulpmiddel, zoals een rekentool"
+   ]
+  ],
+  "V": [
+   [
+    "seo-audit",
+    "Waarom een pagina of site wel of niet scoort in Google"
+   ],
+   [
+    "ai-seo",
+    "Genoemd worden in antwoorden van AI"
+   ],
+   [
+    "schema",
+    "Uitleg voor zoekmachines in de code van een pagina"
+   ],
+   [
+    "site-architecture",
+    "Pagina’s, menu en interne links ordenen"
+   ],
+   [
+    "programmatic-seo",
+    "Veel vergelijkbare pagina’s vanuit één sjabloon"
+   ],
+   [
+    "link-building",
+    "Verwijzingen van andere websites krijgen"
+   ],
+   [
+    "directory-submissions",
+    "Aanmelden bij overzichtssites"
+   ],
+   [
+    "aso",
+    "Vindbaarheid van een app in App Store of Google Play"
+   ]
+  ],
+  "A": [
+   [
+    "ads",
+    "Campagnes plannen, beoordelen en verbeteren"
+   ],
+   [
+    "ad-creative",
+    "Advertentieteksten en varianten"
+   ],
+   [
+    "conversion-tracking",
+    "Resultaten doorgeven aan advertentieplatforms"
+   ],
+   [
+    "analytics",
+    "Metingen op de website opzetten of controleren"
+   ],
+   [
+    "attribution",
+    "Bepalen welk kanaal echt iets oplevert"
+   ],
+   [
+    "ab-testing",
+    "Twee versies eerlijk vergelijken"
+   ],
+   [
+    "marketing-loops",
+    "Vaste, terugkerende controle ontwerpen"
+   ]
+  ],
+  "K": [
+   [
+    "cro",
+    "Pagina of formulier meer laten opleveren"
+   ],
+   [
+    "popups",
+    "Pop-ups en balken"
+   ],
+   [
+    "signup",
+    "Aanmelden voor een account of proefperiode"
+   ],
+   [
+    "onboarding",
+    "Nieuwe gebruikers op weg helpen"
+   ],
+   [
+    "paywalls",
+    "Overstappen naar betaald binnen een app"
+   ],
+   [
+    "churn-prevention",
+    "Opzeggen voorkomen"
+   ],
+   [
+    "emails",
+    "Automatische e-mailreeksen voor bekende contacten"
+   ],
+   [
+    "sms",
+    "Sms- en WhatsApp-berichten"
+   ],
+   [
+    "referrals",
+    "Klanten die klanten aanbrengen, partners met commissie"
+   ]
+  ],
+  "R": [
+   [
+    "prospecting",
+    "Mogelijke zakelijke klanten vinden en beoordelen"
+   ],
+   [
+    "cold-email",
+    "Eerste e-mail aan iemand die je nog niet kent"
+   ],
+   [
+    "sales-enablement",
+    "Presentaties, bezwaren en materiaal voor verkopers"
+   ],
+   [
+    "revops",
+    "Overdracht van marketing naar verkoop"
+   ],
+   [
+    "events",
+    "Beurzen, webinars en bijeenkomsten"
+   ],
+   [
+    "co-marketing",
+    "Actie samen met een partner"
+   ],
+   [
+    "community-marketing",
+    "Groep betrokken volgers opbouwen"
+   ],
+   [
+    "influencer-marketing",
+    "Samenwerken met makers en ambassadeurs"
+   ],
+   [
+    "public-relations",
+    "Persbericht, media en omgaan met een crisis"
+   ]
+  ]
+ },
+ "related": {
+  "ab-testing": "ad-creative ads analytics attribution churn-prevention copy-editing copywriting cro emails marketing-council marketing-loops marketing-psychology onboarding paywalls popups pricing signup sms",
+  "ad-creative": "ads aso copy-editing copywriting customer-research image influencer-marketing marketing-loops marketing-psychology reverse-engineer-marketing video",
+  "ads": "analytics competitor-profiling conversion-tracking copywriting customer-research lead-magnets marketing-council marketing-plan revops",
+  "ai-seo": "attribution competitors content-strategy copywriting directory-submissions influencer-marketing lead-magnets link-building pricing programmatic-seo reverse-engineer-marketing schema seo-audit",
+  "analytics": "aso attribution churn-prevention conversion-tracking cro free-tools lead-magnets marketing-loops referrals reverse-engineer-marketing revops seo-audit sms",
+  "aso": "cro customer-research image",
+  "attribution": "conversion-tracking events influencer-marketing revops",
+  "churn-prevention": "community-marketing emails onboarding paywalls pricing sms",
+  "co-marketing": "content-strategy events launch referrals sales-enablement",
+  "cold-email": "copywriting emails events influencer-marketing link-building marketing-loops product-marketing prospecting revops sales-enablement social",
+  "community-marketing": "customer-research directory-submissions events influencer-marketing link-building referrals social",
+  "competitor-profiling": "competitors content-strategy customer-research link-building marketing-plan pricing prospecting reverse-engineer-marketing sales-enablement seo-audit",
+  "competitors": "copywriting directory-submissions marketing-ideas programmatic-seo reverse-engineer-marketing sales-enablement schema seo-audit site-architecture",
+  "content-strategy": "copywriting directory-submissions emails launch lead-magnets link-building marketing-council programmatic-seo seo-audit site-architecture social",
+  "copy-editing": "copywriting cro marketing-psychology",
+  "copywriting": "cro emails lead-magnets marketing-council marketing-psychology offers popups pricing sales-enablement sms social video",
+  "cro": "free-tools image launch lead-magnets marketing-psychology offers paywalls popups pricing seo-audit signup site-architecture",
+  "customer-research": "influencer-marketing marketing-plan prospecting reverse-engineer-marketing sales-enablement",
+  "directory-submissions": "free-tools image launch link-building programmatic-seo prospecting schema",
+  "emails": "events free-tools launch lead-magnets marketing-ideas marketing-plan offers onboarding popups referrals revops sms social",
+  "events": "launch lead-magnets public-relations revops",
+  "free-tools": "lead-magnets link-building marketing-ideas seo-audit",
+  "image": "seo-audit social video",
+  "influencer-marketing": "referrals social",
+  "launch": "marketing-ideas marketing-plan marketing-psychology offers programmatic-seo referrals revops sales-enablement site-architecture social",
+  "lead-magnets": "popups sms social",
+  "link-building": "marketing-loops public-relations referrals reverse-engineer-marketing seo-audit",
+  "marketing-council": "offers",
+  "marketing-ideas": "marketing-loops marketing-plan programmatic-seo referrals reverse-engineer-marketing",
+  "marketing-loops": "reverse-engineer-marketing",
+  "marketing-plan": "onboarding pricing product-marketing referrals seo-audit",
+  "marketing-psychology": "offers popups pricing referrals social video",
+  "offers": "paywalls pricing sales-enablement",
+  "onboarding": "paywalls reverse-engineer-marketing signup sms",
+  "popups": "sms",
+  "pricing": "revops sales-enablement schema",
+  "product-marketing": "prospecting reverse-engineer-marketing sales-enablement",
+  "programmatic-seo": "reverse-engineer-marketing schema seo-audit site-architecture",
+  "prospecting": "revops sales-enablement",
+  "referrals": "reverse-engineer-marketing",
+  "reverse-engineer-marketing": "social",
+  "revops": "sales-enablement",
+  "schema": "seo-audit site-architecture",
+  "seo-audit": "site-architecture",
+  "social": "video"
+ },
+ "subjects": [
+  [
+   "Industriële hydrauliek",
+   [
+    "Hydraulische systeemreinheid",
+    "Hydraulics 4.0",
+    "Connected hydrauliek"
+   ]
+  ],
+  [
+   "Elektrische aandrijvingen en besturingen",
+   [
+    "AI aan de Edge",
+    "De grens tussen IT en OT",
+    "Van traditionele PLC",
+    "TCO-gids aandrijftechniek",
+    "ROI van een retrofitproject",
+    "Car motion control",
+    "Mass, spring, damper"
+   ]
+  ],
+  [
+   "Lineaire bewegingstechnologie",
+   [
+    "Berekeningsgids kogelomloopspindels",
+    "De ergonomische fabriek"
+   ]
+  ],
+  [
+   "Hägglunds, mobiele robotica",
+   [
+    "Cobots in de praktijk",
+    "Interne logistiek 2.0"
+   ]
+  ],
+  [
+   "Motion- en transportbandsystemen",
+   [
+    "Material flow simulation",
+    "Interne logistiek 2.0"
+   ]
+  ],
+  [
+   "Mobiele hydrauliek",
+   [
+    "A4VG",
+    "A6VM",
+    "M7",
+    "EHC-tractorsimulator"
+   ]
+  ],
+  [
+   "Training via de Bosch Rexroth Academy",
+   [
+    "M7",
+    "Car motion control",
+    "Mass, spring, damper"
+   ]
+  ],
+  [
+   "Service, downloadcenter",
+   [
+    "Van reactief naar predictief onderhoud"
+   ]
+  ],
+  [
+   "Productie en onderhoud",
+   [
+    "OEE-optimalisatie",
+    "Van reactief naar predictief onderhoud",
+    "De ergonomische fabriek"
+   ]
+  ],
+  [
+   "Inkoop",
+   [
+    "TCO-gids aandrijftechniek",
+    "Duurzaam inkopen",
+    "Leveranciersreductie",
+    "Supply chain-risico"
+   ]
+  ],
+  [
+   "Directie",
+   [
+    "ROI van een retrofitproject",
+    "De toekomst van fabrieken",
+    "Roadmap zero-emission"
+   ]
+  ],
+  [
+   "Engineers",
+   [
+    "De grens tussen IT en OT",
+    "Berekeningsgids kogelomloopspindels",
+    "Hydraulische systeemreinheid"
+   ]
+  ]
+ ]
+}
