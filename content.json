@@ -240,7 +240,7 @@
     "R"
    ],
    "does": "Je planningstool voor alle marketingprojecten.",
-   "note": "De agents lezen een Excel-export die elke dinsdag om 09:30 wordt gemaakt. Projecten en budgetten staan alleen in de planner zelf.",
+   "note": "De agents lezen een Excel-export die elke dag om 16:30 wordt gemaakt. Projecten en budgetten staan alleen in de planner zelf.",
    "parts": [
     [
      "Wat je er vindt",
