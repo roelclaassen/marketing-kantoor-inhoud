@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-28",
  "status": {
   "S": "ready",
   "O": "ready",
@@ -429,19 +429,7 @@
     "K",
     "R"
    ],
-   "does": "Wat de agents tot nu toe hebben opgeleverd. Elke dinsdag rond 10:00 komt er een weekrapport bij in Claude.",
-   "links": [
-    [
-     "Eerste resultaten van je marketingteam",
-     "https://claude.ai/artifact/8fc6Vb7THFiFpnpiUENtyf",
-     "Opent alleen in het Claude-account van Roel"
-    ],
-    [
-     "Voorstel: jouw marketingteam van 7 agents",
-     "https://claude.ai/artifact/A4DqdySmbVEkPm2ZuPSrFy",
-     "Opent alleen in het Claude-account van Roel"
-    ]
-   ]
+   "does": "De resultaten van de agents, om te downloaden en samen te gebruiken. Elke dinsdag rond 10:00 maken de agents een weekrapport."
   }
  },
  "guides": {
