@@ -7,7 +7,8 @@
   "V": "ready",
   "A": "ready",
   "K": "ready",
-  "R": "ready"
+  "R": "ready",
+  "G": "card"
  },
  "sources": {
   "li": {
@@ -21,7 +22,8 @@
    "use": "De robot bewaart hier elke export. De advertentie-expert leest mee als je iets vraagt.",
    "state": "auto",
    "by": [
-    "A"
+    "A",
+    "G"
    ]
   },
   "site": {
@@ -658,7 +660,8 @@
     "public-relations",
     "Persbericht, media en omgaan met een crisis"
    ]
-  ]
+  ],
+  "G": []
  },
  "related": {
   "ab-testing": "ad-creative ads analytics attribution churn-prevention copy-editing copywriting cro emails marketing-council marketing-loops marketing-psychology onboarding paywalls popups pricing signup sms",
