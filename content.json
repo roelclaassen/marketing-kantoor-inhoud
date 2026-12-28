@@ -274,10 +274,12 @@
    "state": "now",
    "by": [
     "A",
-    "S"
+    "S",
+    "C",
+    "R"
    ],
-   "does": "De resultaten van de LinkedIn-campagnes in Nederland en België.",
-   "note": "De Advertentie-expert leest de exportbestanden in de map op je pc. De cijfers zelf staan alleen in LinkedIn Insights.",
+   "does": "De resultaten van de LinkedIn-campagnes in Nederland en België, en de lessen uit onze eigen berichten.",
+   "note": "De Advertentie-expert leest de exportbestanden in de map op je pc. De cijfers zelf staan alleen in LinkedIn Insights. De analyse van de eigen berichten staat niet op deze website, maar in ons Claude-project.",
    "parts": [
     [
      "Wat je er vindt",
@@ -288,6 +290,14 @@
       "Demografie: wie de advertenties ziet",
       "Beheer: ingelezen bestanden en doelen",
       "Rapport als pdf, in het Nederlands of Engels"
+     ]
+    ],
+    [
+     "Eigen LinkedIn-berichten",
+     [
+      "Eerdere berichten: wat we in het Nederlands al plaatsten, zodat we niet in herhaling vallen",
+      "Wat werkt: lessen voor nieuwe berichten, de contentkalender en klantverhalen",
+      "Partners en advertenties: lessen voor partnerberichten en advertentieteksten"
      ]
     ],
     [
