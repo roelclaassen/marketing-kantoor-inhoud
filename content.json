@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "status": {
   "S": "ready",
   "O": "ready",
@@ -240,7 +240,7 @@
     "R"
    ],
    "does": "Je planningstool voor alle marketingprojecten.",
-   "note": "De agents lezen een Excel-export die elke dag om 16:30 wordt gemaakt. Projecten en budgetten staan alleen in de planner zelf.",
+   "note": "De agents lezen een Excel-export die elke dag om 16:30 wordt gemaakt. De planner zelf openen ze om de actuele stand te zien. Projecten en budgetten staan alleen in de planner.",
    "parts": [
     [
      "Wat je er vindt",
@@ -252,6 +252,14 @@
       "Teamoverzicht en sjablonen",
       "Archief met resultaten en geleerde lessen",
       "Export naar Excel, PDF en CSV"
+     ]
+    ],
+    [
+     "Wat de agents ermee doen",
+     [
+      "Bekijken: de planning meenemen in een advies of plan",
+      "Toevoegen en aanpassen: alleen als Roel erom vraagt en na akkoord op het voorstel",
+      "Verwijderen en archiveren: doet Roel altijd zelf"
      ]
     ]
    ],
@@ -393,7 +401,8 @@
      "https://github.com/coreyhaines31/marketingskills",
      "Openbaar, in het Engels"
     ]
-   ]
+   ],
+   "note": "Daarnaast vallen de agents terug op een overzicht van erkende marketingtheorie, met per theorie hoe sterk het bewijs is."
   },
   "web": {
    "name": "Websites en bezoekcijfers",
@@ -414,6 +423,7 @@
      "Nu te gebruiken",
      [
       "boschrexroth.com: eigen pagina’s bekijken",
+      "The Vault: kennisplatform van Bosch Rexroth met artikelen, eBooks, webinars en praktijkvoorbeelden",
       "Sites van concurrenten: aanbod en boodschap vergelijken",
       "Europese Commissie: regels en termijnen controleren",
       "Beurs-websites: data en deelnemers opzoeken"
