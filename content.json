@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "status": {
   "S": "ready",
   "O": "ready",
@@ -378,6 +378,196 @@
      "Nederlandse site van Bosch Rexroth",
      "https://www.boschrexroth.com/nl/nl/",
      "Openbaar"
+    ]
+   ]
+  },
+  "vault": {
+   "name": "The Vault",
+   "plate": "The Vault",
+   "state": "now",
+   "by": [
+    "S",
+    "O",
+    "C",
+    "V",
+    "A",
+    "K",
+    "R"
+   ],
+   "does": "Het kennisplatform van Bosch Rexroth, met artikelen voor vijf doelgroepen: engineers, directie, inkoop, productie en service, en studenten.",
+   "note": "Hieronder staan de hoofdartikelen per onderwerp. De lijst wordt elke woensdag gecontroleerd en bijgewerkt als er iets verandert.",
+   "links": [
+    [
+     "Open The Vault",
+     "https://bosch-rexroth.wixt033.intermix.nl/",
+     "Openbaar. Hier staan ook de eBooks, whitepapers, eTools, podcasts, webinars en video’s"
+    ]
+   ],
+   "articles": [
+    [
+     "Civiele techniek",
+     [
+      [
+       "Slimmere hydrauliek geeft Krammersluizen extra capaciteit",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/slimmere-hydrauliek-geeft-krammersluizen-extra-capaciteit"
+      ],
+      [
+       "Het unieke systeemontwerp van de stuwkraan bij Linne",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/het-unieke-systeemontwerp-van-de-stuwkraan-bij-linne"
+      ],
+      [
+       "Bosch Rexroth laat bruggen en sluizen soepel bewegen met directe aandrijvingen van Hägglunds",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/bosch-rexroth-laat-bruggen-en-sluizen-soepel-bewegen-met-directe-aandrijvingen-van-hagglunds"
+      ],
+      [
+       "Duurzaamheid en prestatie in de civiele techniek: de noodzaak van systeemupgrades",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/duurzaamheid-en-prestatie-in-de-civiele-techniek-de-noodzaak-van-systeemupgrades"
+      ]
+     ]
+    ],
+    [
+     "Hägglunds-aandrijvingen",
+     [
+      [
+       "Honderden kilowatts in zakformaat: De ongekende vermogensdichtheid van de Hägglunds Atom",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/honderden-kilowatts-in-zakformaat-de-ongekende-vermogensdichtheid-van-de-hagglunds-atom"
+      ],
+      [
+       "Hägglunds-aandrijvingen helpen Genan om rubber van stortplaatsen te houden",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/hagglunds-aandrijvingen-helpen-genan-om-rubber-van-stortplaatsen-te-houden"
+      ]
+     ]
+    ],
+    [
+     "Scheepvaart en offshore",
+     [
+      [
+       "Mammoets dans met Moeder Natuur",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/mammoets-dans-met-moeder-natuur"
+      ],
+      [
+       "Hoogdynamisch liersysteem voor offshore hijsoperaties",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/hoogdynamisch-liersysteem-voor-offshore-hijsoperaties"
+      ],
+      [
+       "Ook op afstand in veilige haven",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/ook-op-afstand-in-veilige-haven"
+      ],
+      [
+       "Samen op zoek naar goud",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/samen-op-zoek-naar-goud"
+      ]
+     ]
+    ],
+    [
+     "ctrlX en automatisering",
+     [
+      [
+       "Ontketen jouw engineeringpotentieel met Agent iXi: de intelligente AI-copiloot voor ctrlX OS",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/ontketen-jouw-engineeringpotentieel-met-agent-ixi-de-intelligente-ai-copiloot-voor-ctrlx-os"
+      ],
+      [
+       "Van reactie naar preventie: hoe de CRA industriële cybersecurity verandert",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/van-reactie-naar-preventie-hoe-de-cra-industriele-cybersecurity-verandert"
+      ],
+      [
+       "Een platform dat zich onderscheidt in openheid en functionaliteit",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/een-platform-dat-zich-onderscheidt-in-openheid-en-functionaliteit"
+      ],
+      [
+       "Nieuwe robot voor superstrakke aanrechtbladen",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/nieuwe-robot-voor-superstrakke-aanrechtbladen"
+      ],
+      [
+       "DAMBACH vertrouwt op compact control systeem van Bosch Rexroth voor nieuwe shuttle systeem",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/dambach-vertrouwt-op-compact-control-systeem-van-bosch-rexroth-voor-nieuwe-shuttle-systeem"
+      ]
+     ]
+    ],
+    [
+     "Transportsystemen",
+     [
+      [
+       "Efficiënte materiaalstroom bij de productie van tissuepapier",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/efficiente-materiaalstroom-bij-de-productie-van-tissuepapier"
+      ],
+      [
+       "Sputteren én doordraaien in een vacuüm",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/sputteren-en-doordraaien-in-een-vacuum"
+      ]
+     ]
+    ],
+    [
+     "Schroeven, persen en testen",
+     [
+      [
+       "Koppelcurves en thermische dynamica: Hoe automotive schroefspindels 1.800 gascilinders per uur assembleren",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/koppelcurves-en-thermische-dynamica-hoe-automotive-schroefspindels-1800-gascilinders-per-uur-assembleren"
+      ],
+      [
+       "Plug-and-produce testen: De geïntegreerde systeemarchitectuur van de Smart Function Kit",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/plug-and-produce-testen-de-geintegreerde-systeemarchitectuur-van-de-smart-function-kit"
+      ]
+     ]
+    ],
+    [
+     "Lineaire techniek en profielen",
+     [
+      [
+       "De 5 best kept secrets van de Rexroth kogelomloopspindel: ontdek ongekende engineeringsvrijheid",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/de-5-best-kept-secrets-van-de-rexroth-kogelomloopspindel-ontdek-ongekende-engineeringsvrijheid"
+      ],
+      [
+       "De 5 doorslaggevende argumenten: waarom Rexroth kogelrailgeleidingen jouw machineontwerp transformeren",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/de-5-doorslaggevende-argumenten-waarom-rexroth-kogelrailgeleidingen-jouw-machineontwerp-transformeren"
+      ],
+      [
+       "Waarom statische berekeningen uit MTpro vervallen bij alternatieve profielen",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/waarom-statische-berekeningen-uit-mtpro-vervallen-bij-alternatieve-profielen"
+      ]
+     ]
+    ],
+    [
+     "Machinebouw",
+     [
+      [
+       "Koekjes op de millimeter in milliseconden",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/koekjes-op-de-millimeter-in-milliseconden"
+      ],
+      [
+       "Retrofit hydraulische likstenenpers",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/retrofit-hydraulische-likstenenpers"
+      ],
+      [
+       "Samen schaven en slijpen met als resultaat: de perfecte krul",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/samen-schaven-en-slijpen-met-als-resultaat-de-perfecte-krul"
+      ],
+      [
+       "V623: klein van formaat, groots in prestatie",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/v623-klein-van-formaat-groots-in-prestatie"
+      ],
+      [
+       "Wereldprimeur in de wielassemblage",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/wereldprimeur-in-de-wielassemblage"
+      ]
+     ]
+    ],
+    [
+     "Slim meten, lassen en mobiele machines",
+     [
+      [
+       "Slim meten is pas echt weten bij Staco",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/slim-meten-is-pas-echt-weten-bij-staco"
+      ],
+      [
+       "Op het juiste spoor met op afstand beheerde efficiente werktuigdrager",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/op-het-juiste-spoor-met-op-afstand-beheerde-efficiente-werktuigdrager"
+      ],
+      [
+       "Zo tilt Manders Automation lasmachines naar een hoger niveau",
+       "https://bosch-rexroth.wixt033.intermix.nl/nl/tech/zo-tilt-manders-automation-lasmachines-naar-een-hoger-niveau"
+      ]
+     ]
     ]
    ]
   },
